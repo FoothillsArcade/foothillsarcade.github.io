@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141241">
+<title>Sleigh Rush • Foothills Arcade</title>
+<meta name="description" content="Fly Santa's sleigh across a snowy village, dodge air traffic and deliver gifts to glowing chimneys before dawn.">
+<link rel="icon" href="https://sackdash.github.io/star.svg">
+<link rel="stylesheet" href="https://sackdash.github.io/style.css?v=duels">
+</head>
+<body>
+<main>
+<h1 class="sr">Sleigh Rush</h1>
+<p class="sr" id="guide">Fly with WASD, the arrow keys or a drag. Follow the gold arrow to the marked chimney. Press Space or tap the present button to deliver. In solo mode pause with Escape or P. Multiplayer gives two pilots 45 seconds and three lives each. Most presents wins.</p>
+<canvas id="art" aria-label="Santa flying over the village" aria-describedby="guide"></canvas>
+<input type="text" id="room-code" aria-label="Six-character room code" placeholder="ABC123" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" hidden>
+<nav aria-label="Flight controls"></nav>
+<div class="sr" role="status" aria-live="polite" id="status"></div>
+<noscript>Turn on JavaScript to play Sleigh Rush.</noscript>
+</main>
+<script src="https://sackdash.github.io/pixel.js"></script>
+<script src="https://sackdash.github.io/winter.js"></script>
+<script src="https://sackdash.github.io/sleigh-rush/duels.js"></script>
+<script src="https://sackdash.github.io/sleigh-rush/flight.js?v=duels"></script>
+</body>
+</html>

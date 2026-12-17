@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#111333">
+<link rel="icon" href="https://sackdash.github.io/star.svg">
+<title>Sack Dash • A Christmas stealth race</title>
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none}
+body{margin:0;overflow:hidden;background:#101237;color:white;font-family:monospace}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+#screen{position:fixed;inset:0;overflow:hidden}
+button{position:absolute;cursor:pointer;opacity:0;border:none;padding:0}
+#announcer{position:absolute;left:-9999px}
+#code{position:absolute;display:none;background:#100e30;color:#fff6ce;border:3px solid #8d8ada;border-radius:4px;letter-spacing:.28em;text-align:center;font-weight:900;font-family:monospace;text-transform:uppercase;user-select:text;touch-action:auto}
+#code:focus{outline:2px solid #ffcf4d}
+</style>
+</head>
+<body>
+<main id="screen" aria-label="Sack Dash">
+<canvas id="art" aria-label="Sack Dash, Christmas night stealth race"></canvas>
+<input id="code" aria-label="Private room code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC123">
+<nav id="controls"  aria-label="Game controls"></nav>
+<div role="status" aria-live="polite" id="announcer"></div>
+</main>
+<script src="https://sackdash.github.io/sack-dash/game.js"></script>
+</body>
+</html>
